@@ -351,3 +351,4 @@ gio 26 nov 2026, 14:52:01, CET --- ghcr.io/neomediatech/php:8.5-fpm done (image 
 gio 26 nov 2026, 15:01:39, CET --- ghcr.io/neomediatech/php:8.4-apache done (image build needed: true)
 gio 26 nov 2026, 15:07:05, CET --- ghcr.io/neomediatech/php:8.3-apache done (image build needed: true)
 gio 26 nov 2026, 15:07:15, CET --- ghcr.io/neomediatech/php:8.2-apache done (image build needed: true)
+lun 14 dic 2026, 21:32:15, CET --- ghcr.io/neomediatech/php:8.3-fpm done (image build needed: true)
